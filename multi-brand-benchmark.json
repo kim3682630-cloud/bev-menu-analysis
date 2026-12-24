@@ -1,0 +1,65 @@
+{
+  "currency": "CNY",
+  "price_band_mode": "industry",
+  "brands": [
+    {
+      "brand_name": "古茗",
+      "sample_scope": "常规门店完整微信小程序",
+      "channel_type": "常规门店",
+      "addons": [
+        {"name": "珍珠", "price": 1},
+        {"name": "布蕾多多", "price": 6}
+      ],
+      "upgrades": [
+        {"name": "周周9.9咖啡券", "price": 0}
+      ],
+      "items": [
+        {"name": "青橘柠檬水", "category": "果茶·真果肉", "item_type": "drink", "price": 4.9, "store_price": 6.0, "coupon_price": 4.8},
+        {"name": "固体杨枝甘露", "category": "果茶·真果肉", "item_type": "drink", "price": 10.9, "store_price": 13.0, "coupon_price": 10.4, "tags": ["经典人气王"]},
+        {"name": "云岭茉莉", "category": "原叶·鲜奶茶", "item_type": "drink", "price": 13.0, "store_price": 15.0, "coupon_price": 9.9, "tags": ["年度销量第一", "0植脂末"]},
+        {"name": "苦尽柑来拿铁", "category": "咖啡·现磨", "item_type": "drink", "price": 17.9, "store_price": 19.0, "coupon_price": 9.9, "tags": ["推荐"]},
+        {"name": "桃胶木薯炖奶", "category": "季节·限定", "item_type": "drink", "price": 18.0, "store_price": 20.0, "coupon_price": 16.0, "tags": ["首创", "断货王"]},
+        {"name": "蒲烧鳗鱼饭团", "category": "烘焙·小食", "item_type": "snack", "price": 5.9, "store_price": 5.9}
+      ]
+    },
+    {
+      "brand_name": "沪上阿姨",
+      "sample_scope": "常规门店完整双轨主屏",
+      "channel_type": "常规门店",
+      "addons": [
+        {"name": "血糯米", "price": 2},
+        {"name": "芋泥", "price": 3}
+      ],
+      "upgrades": [
+        {"name": "升L-阿拉伯糖", "price": 1}
+      ],
+      "items": [
+        {"name": "青橘柠檬水", "category": "超值解渴", "item_type": "drink", "price": 6.9, "store_price": 9.0},
+        {"name": "千目抹茶冰奶", "category": "超级食物", "item_type": "drink", "price": 9.9, "store_price": 13.0, "tags": ["招牌"]},
+        {"name": "羽衣甘蓝纤体瓶", "category": "超级食物", "item_type": "drink", "price": 15.9, "store_price": 19.0, "tags": ["推荐"]},
+        {"name": "血糯米奶茶", "category": "经典奶茶", "item_type": "drink", "price": 11.0, "store_price": 14.0, "tags": ["经典"]},
+        {"name": "固体杨枝甘露", "category": "真果果茶", "item_type": "drink", "price": 21.0, "store_price": 23.0}
+      ]
+    },
+    {
+      "brand_name": "茶百道",
+      "sample_scope": "常规门店单屏（咖啡+甜品+鲜果）",
+      "channel_type": "常规门店",
+      "addons": [
+        {"name": "冻冻", "price": 1},
+        {"name": "芋泥", "price": 4}
+      ],
+      "upgrades": [
+        {"name": "升埃塞瑰夏SOE", "price": 2},
+        {"name": "换鲜奶", "price": 3}
+      ],
+      "items": [
+        {"name": "美式咖啡", "category": "现磨咖啡", "item_type": "drink", "price": 9.0, "store_price": 14.0},
+        {"name": "虎斑橘拿铁", "category": "现磨咖啡", "item_type": "drink", "price": 15.9, "store_price": 19.0, "tags": ["爆款"]},
+        {"name": "杨枝甘露", "category": "清爽真鲜果", "item_type": "drink", "price": 17.0, "store_price": 18.0, "tags": ["招牌"]},
+        {"name": "固体杨枝甘露", "category": "多料·甜品", "item_type": "drink", "price": 21.0, "store_price": 22.0},
+        {"name": "杨枝甘露甜品杯", "category": "多料·甜品", "item_type": "dessert", "price": 11.0, "store_price": 12.0}
+      ]
+    }
+  ]
+}

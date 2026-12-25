@@ -1,6 +1,45 @@
 {
   "currency": "CNY",
   "price_band_mode": "industry",
+  "report_blocks": {
+    "executive_summary": {
+      "headline": "结论先行：同处 13–15 元主流带，三家货架打法完全不同",
+      "summary": "古茗以高频 9.9 元咖啡券与 4.9 元柠檬水拉低实付门槛；沪上阿姨聚焦超级食物与鲜果高价带；茶百道单屏以现磨咖啡与多料甜品形成双引擎。",
+      "callouts": [
+        "同名同形态单品（固体杨枝甘露）已统一按 drink 口径比价：古茗 ¥10.90 vs 沪上阿姨 ¥21.00 vs 茶百道 ¥21.00。",
+        "茶百道甜品杯（¥11.00）归入 dessert，不混入饮品均价计算，避免拉低饮品均价。"
+      ]
+    },
+    "battlegrounds": [
+      {
+        "track": "经典鲜果茶",
+        "comparison": "固体杨枝甘露：古茗 ¥10.9（券后 ¥10.4）vs 沪上阿姨 ¥21.0 vs 茶百道 ¥21.0",
+        "verdict": "古茗在同形态鲜果茶上具备显著性价比杀伤力，竞品需靠杯型/小料差异化守住 20 元带。"
+      },
+      {
+        "track": "极致引流",
+        "comparison": "青橘柠檬水：古茗 ¥4.9 vs 沪上阿姨 ¥6.9；茶百道以 ¥9.0 美式承接低价流量",
+        "verdict": "10 元以下钩子决定进店转化率，古茗将门槛压至 5 元内。"
+      },
+      {
+        "track": "现磨咖啡",
+        "comparison": "古茗苦尽柑来拿铁券后 ¥9.9 vs 茶百道虎斑橘拿铁 ¥15.9（可 +¥2 升瑰夏 SOE）",
+        "verdict": "古茗靠高频券抢复购，茶百道靠 SOE 升级项拉毛利。"
+      }
+    ],
+    "priority_actions": [
+      {
+        "title": "锁定 10–14 元核心复购带",
+        "owner": "商品企划",
+        "detail": "在主力价格带保留 35%–45% 饮品占比，防止高价款拉高心理门槛。"
+      },
+      {
+        "title": "用低门槛升级项拉升客单",
+        "owner": "研发 / 运营",
+        "detail": "优先配置换鲜奶（+¥3）、升瑰夏豆（+¥2）等低操作耗时升级项，替代过长小料清单。"
+      }
+    ]
+  },
   "brands": [
     {
       "brand_name": "古茗",
@@ -58,7 +97,7 @@
         {"name": "虎斑橘拿铁", "category": "现磨咖啡", "item_type": "drink", "price": 15.9, "store_price": 19.0, "tags": ["爆款"]},
         {"name": "杨枝甘露", "category": "清爽真鲜果", "item_type": "drink", "price": 17.0, "store_price": 18.0, "tags": ["招牌"]},
         {"name": "固体杨枝甘露", "category": "多料·甜品", "item_type": "drink", "price": 21.0, "store_price": 22.0},
-        {"name": "杨枝甘露甜品杯", "category": "多料·甜品", "item_type": "dessert", "price": 11.0, "store_price": 12.0}
+        {"name": "杨枝甘露甜品杯", "category": "多料·甜品", "item_type": "dessert", "price": 11.0, "store_price": 12.0, "tags": ["新品"]}
       ]
     }
   ]
